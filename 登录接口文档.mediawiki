@@ -3,7 +3,7 @@
 从手机登录界面获取用户的用户名和密码，实现登录功能
 
 ## 接口URL
-http:localhost:8080/atits?user=user
+http:localhost:8080/atits/login?user=user
 
 ## 参数说明
 user是一个JSON对象，格式如下：
